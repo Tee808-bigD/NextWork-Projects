@@ -23,4 +23,4 @@ A benchmarking and optimization suite for LLM inference. Demonstrates vLLM deplo
 | 4096 | *TBD* | *TBD* | *TBD* |
 
 ## Analysis
-AWQ reduces model weights from FP16 to INT4. On the T4 GPU, this resulted in a massive 67% reduction in Time To First Token (TTFT) because less memory bandwidth is required to load the weights. However, Time Per Output Token (TPOT) increased slightly due to the overhead of dequantizing the weights on the fly. Overall throughput remains stable.
+AWQ reduces model weights from FP16 to INT4. On the T4 GPU, this resulted in a massive 67% reduction in Time To First Token (TTFT) because less memory bandwidth is required to load the weights. However, Time Per Output Token (TPOT) increased slightly due to the overhead of dequantizing the weights on the fly. Overall throughput remains stable.https://nextwork.ai/vibrant_lavender_shy_sheep/docs/32d49c96-6e27-4d44-b337-c40e59c0b214
