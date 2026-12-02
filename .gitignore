@@ -1,0 +1,6 @@
+.config/
+sample_data/
+*.log
+venv/
+__pycache__/
+*.pyc
